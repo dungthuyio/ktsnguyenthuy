@@ -106,8 +106,8 @@ Trong quan niệm kiến trúc Phương Đông, đồ gỗ không chỉ đóng v
 Để theo dõi các video thực tế tại xưởng, quy trình sản xuất và cập nhật các mẫu thiết kế nội thất mới nhất từ KTS Nguyễn Thủy, Quý khách hàng có thể truy cập các kênh truyền thông chính thức:
 
 * 🎥 **Kênh YouTube chính thức:** [Nội Thất Dung Thủy trên YouTube](https://www.youtube.com/@noithatdungthuy) *(Nơi chia sẻ video quay cận cảnh sản phẩm, video bàn giao thực tế tại nhà khách hàng)*
-* 💼 **Hồ sơ chuyên môn LinkedIn:** [KTS Nguyễn Thủy - LinkedIn Profile](https://www.linkedin.com/in/noithatdungthuy/)
-* 🔵 **Trang cá nhân Facebook:** [KTS Thủy Nguyễn trên Facebook](http://facebook.com/thuynguyen5594) *(Kết nối và tư vấn trực tiếp)*
+* 💼 **Hồ sơ chuyên môn LinkedIn:** [KTS Phùng Văn Chắt - LinkedIn Profile](https://www.linkedin.com/in/noithatdungthuy/)
+* 🔵 **Trang cá nhân Facebook:** [KTS Chat Phung trên Facebook](http://facebook.com/thuynguyen5594) *(Kết nối và tư vấn trực tiếp)*
 * 🌐 **Website chính thức:** [https://dungthuy.io.vn/](https://dungthuy.io.vn/)
 
 ---
