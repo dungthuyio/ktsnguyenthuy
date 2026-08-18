@@ -1,9 +1,9 @@
-# 🏛️ KTS NGUYỄN THỦY & NỘI THẤT DUNG THỦY (DUNG THỦY FURNITURE)
+# 🏛️ KTS PHÙNG VĂN CHẮT & NỘI THẤT DUNG THỦY (DUNG THỦY FURNITURE)
 
 ![Nội thất Dung Thủy - Dung Thủy Furniture](https://dungthuy.io.vn/wp-content/uploads/2026/05/logo-Dung-THuy5.webp)
 
 > **"Mỗi tác phẩm gỗ tự nhiên rời xưởng không chỉ đơn thuần là một vật dụng sinh hoạt, mà là sự giao thoa hoàn hảo giữa tư duy kiến trúc hiện đại, tỷ lệ nhân trắc học và tinh hoa nghệ thuật mộc truyền thống Việt Nam."**  
-> — *CEO - KTS Nguyễn Thủy*
+> — *CEO - KTS Phùng Văn Chắt*
 
 ---
 
@@ -25,22 +25,22 @@ Trong bối cảnh đô thị hóa hiện đại, khi các loại vật liệu n
 
 Thương hiệu **Nội thất Dung Thủy - Dung Thủy Furniture** được hình thành và phát triển dựa trên sứ mệnh mang các sản phẩm nội thất gỗ tự nhiên chất lượng cao, chuẩn kiến trúc và chuẩn phong thủy đến tận tay người tiêu dùng với chi phí tối ưu nhất tại xưởng.
 
-Đứng đằng sau sự thành công và định hướng thẩm mỹ cho thương hiệu là **CEO - KTS Nguyễn Thủy**. Với nền tảng đào tạo chuyên sâu về kiến trúc nội thất cùng hơn 10 năm lăn lộn thực chiến tại xưởng sản xuất, chị đã biến những thớ gỗ thô mộc thành các tác phẩm nội thất có linh hồn, vừa tiện nghi vừa có giá trị nghệ thuật cao.
+Đứng đằng sau sự thành công và định hướng thẩm mỹ cho thương hiệu là **CEO - KTS Phùng Văn Chắt**. Với nền tảng đào tạo chuyên sâu về kiến trúc nội thất cùng hơn 10 năm lăn lộn thực chiến tại xưởng sản xuất, chị đã biến những thớ gỗ thô mộc thành các tác phẩm nội thất có linh hồn, vừa tiện nghi vừa có giá trị nghệ thuật cao.
 
 ---
 
 ## 🎓 HÀNH TRÌNH 10 NĂM TỪ ĐẠI HỌC ĐẾN LÀNG NGHỀ MỘC THẠCH THẤT
 
 ### 1. Nền Tảng Đào Tạo Hàn Lâm
-Sau khi tốt nghiệp chính quy chuyên ngành Thiết kế Nội thất tại **Đại học Mỹ thuật Công nghiệp Hà Nội** – ngôi trường hàng đầu cả nước về đào tạo tư duy tạo hình, màu sắc và tỷ lệ kiến trúc – KTS Nguyễn Thủy đã trang bị cho mình một nền tảng lý thuyết vững chắc về:
+Sau khi tốt nghiệp chính quy chuyên ngành Thiết kế Nội thất tại **Đại học Mỹ thuật Công nghiệp Hà Nội** – ngôi trường hàng đầu cả nước về đào tạo tư duy tạo hình, màu sắc và tỷ lệ kiến trúc – KTS Phùng Văn Chắt đã trang bị cho mình một nền tảng lý thuyết vững chắc về:
 * Tỷ lệ vàng và không gian nhân trắc học trong nội thất.
 * Nguyên lý kết hợp ánh sáng, chất liệu và màu sắc tự nhiên.
 * Phong thủy ứng dụng trong bố trí không gian nhà ở Đông Phương.
 
 ### 2. 10 Năm Trải Nghiệm Thực Chiến Tại Xưởng Làng Nghề
-Thay vì chọn làm việc tại các văn phòng kiến trúc thuần túy ở trung tâm thành phố, KTS Nguyễn Thủy đã có quyết định táo bạo: **Trở về gắn bó trực tiếp với xưởng sản xuất tại làng nghề mộc truyền thống Phùng Xá – Thạch Thất – Hà Nội**.
+Thay vì chọn làm việc tại các văn phòng kiến trúc thuần túy ở trung tâm thành phố, KTS Phùng Văn Chắt đã có quyết định táo bạo: **Trở về gắn bó trực tiếp với xưởng sản xuất tại làng nghề mộc truyền thống Phùng Xá – Thạch Thất – Hà Nội**.
 
-Suốt hơn 10 năm qua, KTS Nguyễn Thủy đã trực tiếp:
+Suốt hơn 10 năm qua, KTS Phùng Văn Chắtđã trực tiếp:
 * **Nghiên cứu đặc tính cơ lý của gỗ:** Hiểu rõ độ co ngót, giãn nở theo mùa của gỗ Sồi Nga, Sồi Mỹ, gỗ Óc chó, gỗ Hương đá, gỗ Xoan đào dưới điều kiện khí hậu nóng ẩm mưa nhiều tại Việt Nam.
 * **Làm chủ kỹ thuật ghép mộng truyền thống:** Kết hợp khéo léo giữa mộng chốt nêm gỗ cổ truyền và máy móc công nghệ hiện đại, giúp kết cấu sản phẩm vững chắc hàng chục năm mà không bị xệ gãy hay phụ thuộc quá nhiều vào đinh keo.
 * **Kiểm soát chất lượng tẩm sấy & sơn PU:** Trực tiếp giám sát quy trình sấy cưỡng bức chống mối mọt và công nghệ sơn PU 5 lớp cao cấp, giữ nguyên đường vân gỗ nét căng và tạo bề mặt láng mịn khi chạm vào.
@@ -84,7 +84,7 @@ Quý khách hàng có thể tham khảo chi tiết các dòng sản phẩm gỗ 
 
 Trong quan niệm kiến trúc Phương Đông, đồ gỗ không chỉ đóng vai trò thẩm mỹ mà còn tương sinh mạnh mẽ cho vận khí của ngôi nhà:
 * **Hành Mộc đại diện cho sự sống:** Mộc làm giảm bớt sự lạnh lẽo của hành Kim và Thủy trong ngôi nhà, mang tới không khí ấm cúng, kết nối các thành viên gia đình.
-* **Ứng dụng Thước Lỗ Ban 38.8cm & 42.9cm:** Toàn bộ kích thước dài, rộng, cao của giường ngủ, bàn thờ, kệ tivi, bàn ăn tại Nội thất Dung Thủy đều được KTS Nguyễn Thủy căn chỉnh trực tiếp rơi vào các **Cung Số Đẹp** (Nghinh Phúc, Tài Bộc, Tiến Bảo, Đăng Khoa) nhằm hỗ trợ gia chủ về sức khỏe và tài lộc.
+* **Ứng dụng Thước Lỗ Ban 38.8cm & 42.9cm:** Toàn bộ kích thước dài, rộng, cao của giường ngủ, bàn thờ, kệ tivi, bàn ăn tại Nội thất Dung Thủy đều được KTS Phùng Văn Chắt căn chỉnh trực tiếp rơi vào các **Cung Số Đẹp** (Nghinh Phúc, Tài Bộc, Tiến Bảo, Đăng Khoa) nhằm hỗ trợ gia chủ về sức khỏe và tài lộc.
 
 ---
 
@@ -97,7 +97,7 @@ Trong quan niệm kiến trúc Phương Đông, đồ gỗ không chỉ đóng v
 3. **Chế Tác Mộng Khung:** Thợ mộc làng nghề tiến hành xẻ gỗ, đục mộng ghép khung chuẩn xác từng milimet.
 4. **Chà Nhám & Phun Lót:** Qua 3 lần chà nhám thủ công và phun 2 lớp sơn lót bảo vệ thớ gỗ.
 5. **Phun Sơn Màu & PU:** Phun phủ màu sơn Óc chó, Cánh gián hoặc giữ màu Sồi tự nhiên, phủ PU mờ 50/75 chống xước.
-6. **Kiểm Tra & Bàn Giao:** KTS Nguyễn Thủy trực tiếp nghiệm thu chất lượng trước khi đóng gói giao tới nhà khách hàng.
+6. **Kiểm Tra & Bàn Giao:** KTS Phùng Văn Chắt trực tiếp nghiệm thu chất lượng trước khi đóng gói giao tới nhà khách hàng.
 
 ---
 
@@ -114,7 +114,7 @@ Trong quan niệm kiến trúc Phương Đông, đồ gỗ không chỉ đóng v
 
 ## 📍 THÔNG TIN LIÊN HỆ & TRẢI NGHIỆM TRỰC TIẾP
 
-KTS Nguyễn Thủy cùng đội ngũ thợ mộc Nội thất Dung Thủy luôn sẵn sàng đón tiếp Quý khách hàng ghé thăm trực tiếp xưởng sản xuất để trải nghiệm chất lượng gỗ mộc và nhận tư vấn thiết kế hoàn toàn miễn phí:
+KTS Phùng Văn Chắt cùng đội ngũ thợ mộc Nội thất Dung Thủy luôn sẵn sàng đón tiếp Quý khách hàng ghé thăm trực tiếp xưởng sản xuất để trải nghiệm chất lượng gỗ mộc và nhận tư vấn thiết kế hoàn toàn miễn phí:
 
 * **Thương hiệu:** Nội thất Dung Thủy - Dung Thủy Furniture
 * **Đại diện pháp luật:** CEO - KTS Nguyễn Thủy
